@@ -1,0 +1,3 @@
+resume_file,score_0_100,embedding_similarity,skill_coverage,matched_skills,missing_skills
+resume1.txt,57.99,0.5787423253059387,0.5833333333333334,"a/b testing, eda, numpy, pandas, python, sql, tableau","data cleaning, data visualization, git, machine learning, power bi"
+resume2.txt,36.88,0.49168655276298523,0.0,,"a/b testing, data cleaning, data visualization, eda, git, machine learning, numpy, pandas, power bi, python, sql, tableau"
