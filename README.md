@@ -4,7 +4,7 @@ Scores resumes against job descriptions using:
 - Sentence embeddings (SentenceTransformers)
 - Applied cosine similarity on embedding vectors to compute resume–job match scores (0–100) for automated applicant screening.
 - Implemented skill match and gap analysis to quantify job-required skill coverage (%), identify missing competencies, and generate actionable resume improvement recommendations.
-- Recommendations to improve the resume ATS Score by 80%
+
 
 ## Run (CLI)
 pip install -r requirements.txt
